@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b27">
+  <meta name="description" content="Laboratorios de seguridad resueltos en DockerLabs.es por Álvaro M. Emparán Flores.">
+  <title>Security Labs — Álvaro M. Emparán Flores</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101b27;--paper:#f1f5fc;--muted:#aebfdd;--lime:#4f8cff;--line:rgba(225,236,255,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:Manrope,Arial,sans-serif;font-size:15px;line-height:1.65}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}a{color:inherit;text-decoration:none}.mono,.eyebrow,.tag{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+    .topbar{height:80px;border-bottom:1px solid var(--line);display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:18px}.brand span{font-weight:600}.back{color:#c6d5ef;font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}.back:hover,.lab-link:hover{color:var(--lime)}
+    .hero{padding:100px 0 70px}.eyebrow{color:var(--lime);display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:26px;height:1px;background:var(--lime)}h1{font-size:clamp(42px,6.2vw,78px);line-height:1.04;letter-spacing:-.065em;margin:25px 0 19px;max-width:790px}.intro{font-size:17px;color:var(--muted);max-width:650px;margin:0}
+    .labs{padding:20px 0 94px}.labs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.lab-card{border:1px solid var(--line);padding:27px;min-height:280px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.01));transition:transform .2s,border-color .2s}.lab-card:hover{border-color:rgba(79,140,255,.6);transform:translateY(-2px)}.number{color:var(--lime);font:11px "DM Mono",monospace}.lab-card h2{font-size:22px;letter-spacing:-.045em;line-height:1.2;margin:18px 0 10px}.lab-card p{color:var(--muted);font-size:13px;margin:0}.lab-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tag{padding:7px 9px;border:1px solid var(--line);color:#c7d5ed;font-size:10px}.lab-link{display:inline-flex;align-items:center;gap:10px;color:var(--lime);font-size:12px;font-weight:700;margin-top:22px}.note{margin-top:22px;color:#8299c3;font-size:12px}.footer{border-top:1px solid var(--line);padding:27px 0;color:#9aa8a8;font-size:11px}.footer strong{color:var(--paper)}
+    @media(max-width:800px){.wrap{width:min(100% - 40px,600px)}.topbar{height:68px}.hero{padding:72px 0 55px}.labs{padding-bottom:70px}.labs-grid{grid-template-columns:1fr}.lab-card{min-height:225px}}
+    @media(max-width:430px){.wrap{width:calc(100% - 32px)}.brand{font-size:16px}h1{font-size:43px}.intro{font-size:15px}.nav{gap:20px}.back{font-size:10px}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><nav class="nav wrap" aria-label="Navegación principal"><a class="brand" href="index.html">Álvaro M. <span>Emparán Flores</span></a><a class="back" href="index.html">Volver al perfil ↩</a></nav></header>
+  <main>
+    <section class="hero"><div class="wrap"><div class="eyebrow">DockerLabs.es · Security labs</div><h1>Aprender haciendo.<br>Documentar para compartir.</h1><p class="intro">Write-ups de máquinas resueltas, con enumeración, explotación, escalada de privilegios y aprendizajes técnicos.</p></div></section>
+    <section class="labs"><div class="wrap"><div class="labs-grid">
+      <article class="lab-card"><div><span class="number">01 — PRÓXIMAMENTE</span><h2>Agrega tu primer laboratorio</h2><p>Usa esta tarjeta como plantilla para enlazar el repositorio, el write-up y las técnicas empleadas.</p><div class="lab-meta"><span class="tag">Linux</span><span class="tag">Web</span><span class="tag">DockerLabs</span></div></div><a class="lab-link" href="https://github.com/alvarigno" target="_blank" rel="noopener noreferrer">Ver repositorio ↗</a></article>
+      <article class="lab-card"><div><span class="number">02 — PRÓXIMAMENTE</span><h2>Segundo laboratorio</h2><p>Describe el objetivo, el vector de entrada y el aprendizaje principal de la máquina.</p><div class="lab-meta"><span class="tag">Enumeración</span><span class="tag">Privilege escalation</span></div></div><a class="lab-link" href="https://github.com/alvarigno" target="_blank" rel="noopener noreferrer">Ver repositorio ↗</a></article>
+      <article class="lab-card"><div><span class="number">03 — PRÓXIMAMENTE</span><h2>Tercer laboratorio</h2><p>Reemplaza esta tarjeta por una máquina resuelta y enlaza su documentación técnica.</p><div class="lab-meta"><span class="tag">Write-up</span><span class="tag">CTF</span></div></div><a class="lab-link" href="https://github.com/alvarigno" target="_blank" rel="noopener noreferrer">Ver repositorio ↗</a></article>
+    </div><p class="note">Para publicar una nueva resolución, duplica una tarjeta y actualiza el nombre, las etiquetas, la descripción y el enlace al repositorio.</p></div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><strong>Álvaro M. Emparán Flores</strong> · Security Labs · DockerLabs.es</div></footer>
+</body>
+</html>
